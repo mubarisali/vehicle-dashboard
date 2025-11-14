@@ -1,0 +1,5 @@
+- Clean the data
+- Calculate YoY growth: (2024 - 2023) / 2023 × 100
+- Calculate QoQ growth: (Q4 - Q3) / Q3 × 100
+- Aggregate by vehicle category
+- Create summary statistics
